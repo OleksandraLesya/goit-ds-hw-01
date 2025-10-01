@@ -1,0 +1,11 @@
+*.pyc
+__pycache__/
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.log
+/dist
+addressbook.pkl

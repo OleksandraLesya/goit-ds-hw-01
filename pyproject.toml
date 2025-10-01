@@ -1,0 +1,20 @@
+[project]
+name = "cli-assistant-bot"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Oleksandra",email = "atcoukraine@gmail.com"}
+]
+license = {text = "n"}
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+]
+
+[tool.poetry]
+package-mode = false
+packages = [{ include = "cli_assistant_bot.py" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
